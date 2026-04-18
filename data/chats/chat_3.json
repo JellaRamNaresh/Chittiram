@@ -1,0 +1,14 @@
+{
+  "id": "chat_3",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hello chittee"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello there! It's good to hear from you again.\n\nI noticed you mentioned your exam is tomorrow and you're wondering if you can complete your project. That sounds like a lot to juggle right now. How can I best help you with those today? Perhaps we can break down your project, or review some key concepts for your exam?"
+    }
+  ]
+}

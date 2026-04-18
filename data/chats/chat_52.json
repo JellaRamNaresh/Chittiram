@@ -1,0 +1,14 @@
+{
+  "id": "chat_52",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "latest ai news"
+    },
+    {
+      "role": "assistant",
+      "content": "SEARCH_OK"
+    }
+  ]
+}

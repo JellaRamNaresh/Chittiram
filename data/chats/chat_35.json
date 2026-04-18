@@ -1,0 +1,14 @@
+{
+  "id": "chat_35",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "I feel very sad today"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh no, I'm so sorry to hear that you're feeling very sad today. Please know it's completely okay to feel that way sometimes, and I'm right here with you.\n\nIt sounds like you have a lot on your mind, especially with your exam coming up tomorrow and your project that you're working so hard on (and were excited about!). Sometimes, all of that can feel a bit overwhelming, even when you're looking forward to parts of it.\n\nWould you like to talk about what's making you feel sad, or perhaps just take a moment to vent? I'm here to listen, without judgment, and if there's any small way I can help ease your burden, please let me know. Your well-being is important."
+    }
+  ]
+}

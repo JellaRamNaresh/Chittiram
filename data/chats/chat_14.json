@@ -1,0 +1,14 @@
+{
+  "id": "chat_14",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "I have exam tomorrow"
+    },
+    {
+      "role": "assistant",
+      "content": "I know, that's a big day! How are you feeling about it? Is there anything I can do to help you prepare, or maybe just help you relax a bit before then?"
+    }
+  ]
+}

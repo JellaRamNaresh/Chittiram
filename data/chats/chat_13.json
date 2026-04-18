@@ -1,0 +1,14 @@
+{
+  "id": "chat_13",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "tell me about artificial intelligence"
+    },
+    {
+      "role": "assistant",
+      "content": "Certainly! Artificial intelligence, or AI, is a broad field of computer science focused on creating machines that can perform tasks that typically require human intelligence.\n\nIn simpler terms, it's about making computers smart enough to:\n\n*   **Learn:** AI systems can learn from data, identifying patterns and making decisions or predictions.\n*   **Reason:** They can solve problems and make logical deductions.\n*   **Understand Language:** Many AIs can process and understand human language (like what we're doing right now!).\n*   **Perceive:** Some AI can interpret visual information (like identifying objects in images) or audio.\n*   **Move and Manipulate:** In robotics, AI helps machines navigate physical environments.\n\nThink about things like virtual assistants on your phone, recommendation systems on streaming services, self-driving cars, or even the spam filter in your email – these all use various forms of AI!\n\nIt's a really fascinating and rapidly evolving area. Is there anything specific about AI you're curious about?"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "chat_111",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Tell me a short joke"
+    },
+    {
+      "role": "assistant",
+      "content": "Why don't scientists trust atoms?\n\nBecause they make up everything!"
+    }
+  ]
+}

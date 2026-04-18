@@ -1,0 +1,14 @@
+{
+  "id": "chat_45",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "time"
+    },
+    {
+      "role": "assistant",
+      "content": "06:10 PM IST"
+    }
+  ]
+}

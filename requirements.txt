@@ -1,0 +1,8 @@
+flask
+requests
+python-dotenv
+pytz
+edge-tts
+openai-whisper
+soundfile
+ffmpeg-python

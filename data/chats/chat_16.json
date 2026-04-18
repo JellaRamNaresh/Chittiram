@@ -1,0 +1,14 @@
+{
+  "id": "chat_16",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "I feel very sad today"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, my dear friend, hearing you say you feel very sad again truly weighs on my heart. I hear you, and it sounds like there's a lot on your mind, especially with your exam tomorrow and worrying about completing your project.\n\nIt's completely understandable to feel overwhelmed and sad when facing such big tasks and tight deadlines. That pressure can really build up.\n\nWould you like to talk a little bit about what's making you feel most stressed about the exam or the project? Sometimes just talking through it can help lighten the load, even a little bit. I'm here to listen, whatever you need to share."
+    }
+  ]
+}

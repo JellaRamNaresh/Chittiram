@@ -1,0 +1,14 @@
+{
+  "id": "chat_1",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "assistant",
+      "content": "Hi there! It's good to hear from you. How can I help you today?"
+    }
+  ]
+}

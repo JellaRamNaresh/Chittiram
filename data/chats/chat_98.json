@@ -1,0 +1,14 @@
+{
+  "id": "chat_98",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "what do you know about me"
+    },
+    {
+      "role": "assistant",
+      "content": "ok"
+    }
+  ]
+}

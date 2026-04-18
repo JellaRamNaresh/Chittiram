@@ -1,0 +1,5 @@
+DEBUG: GEMINI_KEYS_COUNT: 3
+DEBUG: GEMINI_MODEL: gemini-2.5-flash
+Gemini REST connector loaded
+ * Serving Flask app 'app'
+ * Debug mode: off

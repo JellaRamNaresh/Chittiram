@@ -1,0 +1,32 @@
+{
+  "profile": {
+    "name": "sad now.",
+    "education": "computer science",
+    "goal": "learn something about machine learning.",
+    "interest": "your way of talking."
+  },
+  "notes": [
+    "my exam is tomorrow",
+    "can i complete my project",
+    "I am excited about my project",
+    "I am excited about my project",
+    "my exam is tomorrow",
+    "my exam is tomorrow",
+    "my exams are completed"
+  ],
+  "last_topics": [
+    "hii chittee",
+    "hi judy",
+    "let s dive",
+    "bye",
+    "iam feeling happy"
+  ],
+  "conversation_summary": "Earlier, the user discussed hi; i just said hii ! hii?. Chittee replied with guidance around 1. Step 1 Reflect on your current academic standing. Are you prepared to delve...; 1. Reflect on your current academic standing. Are you prepared to delve into a.... Use this as background context and continue the conversation naturally.",
+  "topic_anchor": "virat kohli",
+  "time_events": [
+    {
+      "event_text": "i have exam tomorrow",
+      "event_date": "2026-03-11"
+    }
+  ]
+}

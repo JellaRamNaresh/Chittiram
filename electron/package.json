@@ -1,0 +1,53 @@
+{
+  "name": "chittee79",
+  "version": "7.9.0",
+  "description": "Chittee Personal AI Assistant",
+  "main": "main.js",
+
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+
+  "build": {
+  "appId": "com.chittee.ai",
+  "productName": "Chittee7.9",
+
+  "directories": {
+    "output": "release"
+  },
+
+  "extraResources": [
+    {
+      "from": "backend",
+      "to": "backend"
+    }
+  ],
+
+  "files": [
+      "**/*",
+      "backend/**/*",
+      "../app.py",
+      "../services/**/*",
+      "../emotion/**/*",
+      "../llm/**/*",
+      "../data/**/*",
+      "../templates/**/*",
+      "../static/**/*"
+    ],
+
+  "win": {
+      "target": "nsis"
+    }
+ },
+
+    
+
+    
+
+
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.6.0"
+  }
+}

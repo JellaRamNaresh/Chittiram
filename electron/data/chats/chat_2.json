@@ -1,0 +1,14 @@
+{
+  "id": "chat_2",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "byee"
+    },
+    {
+      "role": "assistant",
+      "content": "Goodbye! Feel free to reach out anytime."
+    }
+  ]
+}

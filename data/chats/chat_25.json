@@ -1,0 +1,14 @@
+{
+  "id": "chat_25",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you"
+    },
+    {
+      "role": "assistant",
+      "content": "Hi there! I'm Chittee, your helpful personal AI companion.\n\nIt's great to connect with you! I'm here to assist you with whatever you need, whether it's helping you plan your project, brainstorm ideas, or just chat through things.\n\nSpeaking of your project, I remember you mentioned your exam is tomorrow, and you're wondering if you can complete your project, which you're very excited about! We can definitely dive into that when you're ready. What can I do for you right now?"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chittee 7.9</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  </head>
+  <body>
+    <div id="avatar-container"></div>
+
+    <div class="app-shell">
+      <div class="emotion-widget">
+        <div id="emotion-circle" class="emotion-circle">&#x1F610;</div>
+        <div id="emotion-label" class="emotion-label">neutral</div>
+      </div>
+
+      <header class="topbar">
+        <h1>&#x1F9DE;&#x200D;&#x2640;&#xFE0F; Chittee 7.9</h1>
+        <div class="topbar-right">
+          <button id="voice-mode-toggle" class="voice-toggle-btn" type="button" aria-label="Voice Mode">
+            Voice: OFF
+          </button>
+          <button
+            class="voice-toggle-btn"
+            type="button"
+            aria-label="Enter Avatar Mode"
+            onclick="window.location.href='/avatar'"
+          >
+            Avatar Mode
+          </button>
+          <button id="camera-mode-toggle" class="voice-toggle-btn" type="button" aria-label="Camera Mode">
+            📷 Camera Mode: OFF
+          </button>
+          <div class="status">
+            <span id="status-dot" class="status-dot online" aria-hidden="true"></span>
+            <span id="status-text" class="status-text">Online</span>
+          </div>
+        </div>
+      </header>
+
+      <main id="chat" class="chat-area" aria-live="polite"></main>
+      <div id="camera-box" class="camera-box hidden">
+        <video id="camera-stream" autoplay playsinline muted></video>
+      </div>
+
+      <form id="chat-form" class="input-row" autocomplete="off">
+        <input
+          id="userInput"
+          type="text"
+          name="message"
+          placeholder="Type your message..."
+          maxlength="2000"
+          required
+        />
+        <button id="micBtn" type="button" aria-label="Microphone">🎤</button>
+        <button id="send-btn" type="submit">Send</button>
+      </form>
+    </div>
+
+    <video id="camera-preview" autoplay playsinline muted></video>
+
+    <script src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.165.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.165.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module">
+      import {
+        initAvatar,
+        loadAvatarModel,
+        setAvatarEmotion
+      } from "{{ url_for('static', filename='avatar/avatar_engine.js') }}";
+      import {
+        installAutoLipSync
+      } from "{{ url_for('static', filename='avatar/lipSync.js') }}";
+
+      const avatarContainer = document.getElementById("avatar-container");
+      if (avatarContainer) {
+        initAvatar(avatarContainer);
+        loadAvatarModel("/static/models/female.glb");
+      }
+
+      installAutoLipSync();
+
+      const emotionLabel = document.getElementById("emotion-label");
+      if (emotionLabel) {
+        const applyEmotion = () => {
+          setAvatarEmotion((emotionLabel.textContent || "neutral").trim().toLowerCase());
+        };
+
+        applyEmotion();
+        new MutationObserver(applyEmotion).observe(emotionLabel, {
+          childList: true,
+          characterData: true,
+          subtree: true,
+        });
+      }
+
+      const sourceVideo = document.getElementById("camera-stream");
+      const previewVideo = document.getElementById("camera-preview");
+
+      if (sourceVideo && previewVideo) {
+        const syncPreview = () => {
+          const stream = sourceVideo.srcObject;
+          if (stream && previewVideo.srcObject !== stream) {
+            previewVideo.srcObject = stream;
+            previewVideo.play().catch(() => {});
+          }
+
+          previewVideo.style.display = sourceVideo.hidden ? "none" : "block";
+        };
+
+        syncPreview();
+        new MutationObserver(syncPreview).observe(sourceVideo, {
+          attributes: true,
+          attributeFilter: ["hidden", "style"],
+        });
+        setInterval(syncPreview, 500);
+      }
+    </script>
+  </body>
+</html>

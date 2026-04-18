@@ -1,0 +1,14 @@
+{
+  "id": "chat_23",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "latest AI news offline probe 1772955330"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm currently unable to process that request. Please try again shortly."
+    }
+  ]
+}

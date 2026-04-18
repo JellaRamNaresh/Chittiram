@@ -1,0 +1,14 @@
+{
+  "id": "chat_96",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "latest ai news"
+    },
+    {
+      "role": "assistant",
+      "content": "Here's what I found from recent sources:\n\n- reuters.com reports that A major company announced new AI chips today for data centers.\n- thehindu.com reports that Government released AI policy update focused on safety and innovation.\n\nWould you like more details?"
+    }
+  ]
+}

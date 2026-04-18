@@ -1,0 +1,14 @@
+{
+  "id": "chat_10",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi"
+    },
+    {
+      "role": "assistant",
+      "content": "Hi there! It's good to hear from you.\n\nI remember you mentioned your exam is tomorrow, and you were also wondering if you could complete your project. That sounds like a lot to manage right now. How are you feeling about everything?"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "chat_113",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Tell me a short joke"
+    },
+    {
+      "role": "assistant",
+      "content": "Why was the computer cold?\n\nBecause it left its Windows open!"
+    }
+  ]
+}

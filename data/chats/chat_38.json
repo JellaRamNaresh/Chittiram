@@ -1,0 +1,14 @@
+{
+  "id": "chat_38",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm currently unable to process that request. Please try again shortly."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "chat_6",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who is modi"
+    },
+    {
+      "role": "assistant",
+      "content": "Narendra Modi is the current Prime Minister of India. He has been in this role since May 2014 and is a member of the Bharatiya Janata Party (BJP). Before becoming Prime Minister, he served as the Chief Minister of Gujarat for over 12 years."
+    }
+  ]
+}

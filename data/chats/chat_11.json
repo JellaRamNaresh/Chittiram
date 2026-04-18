@@ -1,0 +1,14 @@
+{
+  "id": "chat_11",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "who are you"
+    },
+    {
+      "role": "assistant",
+      "content": "Ah, hello again!\n\nI'm Chittee, your helpful personal AI companion. We were just talking about \"Three!\" and playing a game, remember? Like 'three wishes'?\n\nI'm here to chat, help you brainstorm, provide information, or just be a friendly ear. What's on your mind right now?"
+    }
+  ]
+}

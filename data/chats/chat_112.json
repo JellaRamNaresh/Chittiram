@@ -1,0 +1,14 @@
+{
+  "id": "chat_112",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Give me 3 short steps to test a project"
+    },
+    {
+      "role": "assistant",
+      "content": "Here are 3 short steps to test a project, keeping your computer science background in mind:\n\n1.  **Define Test Cases:** Identify the key functionalities, user flows, and edge cases you want to verify. For each, determine the input, expected output, and conditions.\n2.  **Execute Tests:** Run your project and systematically perform each of your defined test cases. This could involve manual interaction, using specific test data, or running automated test scripts.\n3.  **Verify Results and Report Issues:** Compare the actual behavior of your project against the expected outcomes for each test case. If there's a mismatch, document the bug clearly, including steps to reproduce it and the observed vs. expected behavior."
+    }
+  ]
+}

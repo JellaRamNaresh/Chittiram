@@ -1,0 +1,14 @@
+{
+  "id": "chat_53",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "stream test"
+    },
+    {
+      "role": "assistant",
+      "content": "This is a streaming test reply for validation only."
+    }
+  ]
+}

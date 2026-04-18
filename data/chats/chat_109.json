@@ -1,0 +1,14 @@
+{
+  "id": "chat_109",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Give me 3 short steps to test a project"
+    },
+    {
+      "role": "assistant",
+      "content": "Hey Nani! With your exam tomorrow and project completion on your mind, here are 3 short steps to quickly test your project:\n\n1.  **Run Core Functions:** Start your project and go through each of its main features. Verify that the primary functionalities work exactly as you intended.\n2.  **Input Edge Cases:** Test your project with unusual or boundary inputs (e.g., empty fields, very long strings, zero, maximum values). See how it behaves and if it handles these gracefully without crashing.\n3.  **Look for Bugs & Errors:** Try to intentionally \"break\" parts of your project or use it incorrectly. Check if it displays meaningful error messages, and ensure it doesn't crash or produce unexpected results."
+    }
+  ]
+}

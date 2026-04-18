@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Node
+node_modules/
+
+# Build files
+build/
+dist/
+
+# Electron
+electron/dist/
+electron/release/
+
+# Executables
+*.exe
+*.dll
+*.pkg
+*.asar
+
+# Large ML libs (optional safeguard)
+*.pt
+*.pth

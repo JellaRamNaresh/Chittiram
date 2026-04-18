@@ -1,0 +1,14 @@
+{
+  "id": "chat_114",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "i thought you are chittee 7.9"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm Chittee 7.9, your emotionally intelligent AI companion. I'm here with you."
+    }
+  ]
+}

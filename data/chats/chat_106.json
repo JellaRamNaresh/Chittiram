@@ -1,0 +1,14 @@
+{
+  "id": "chat_106",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "i study computer science"
+    },
+    {
+      "role": "assistant",
+      "content": "ok"
+    }
+  ]
+}

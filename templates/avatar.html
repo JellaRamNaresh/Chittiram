@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chittee Avatar Mode</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(circle at top, rgba(23, 195, 178, 0.16), transparent 32%),
+          linear-gradient(180deg, #08101c 0%, #03070e 100%);
+        overflow: hidden;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        color: #e7f7ff;
+      }
+
+      #avatarCanvas {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+      }
+
+      #cameraBox {
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        width: 200px;
+        height: 150px;
+        overflow: hidden;
+        border: 2px solid #2de4c7;
+        border-radius: 14px;
+        background: #020508;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+      }
+
+      #cameraBox video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      #avatarSelector {
+        position: fixed;
+        top: 20px;
+        left: 20px;
+        z-index: 10;
+      }
+
+      #avatarSelector button {
+        margin-right: 10px;
+        padding: 8px 12px;
+        background: #00ffd5;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        color: #04131c;
+        font-weight: 600;
+      }
+
+      #toolbar {
+        position: fixed;
+        top: 68px;
+        left: 20px;
+        display: flex;
+        gap: 10px;
+        z-index: 10;
+      }
+
+      #toolbar button {
+        border: 1px solid #315b66;
+        border-radius: 999px;
+        background: rgba(8, 19, 31, 0.86);
+        color: #dffaf4;
+        padding: 10px 14px;
+        font-size: 14px;
+        cursor: pointer;
+      }
+
+      #statusBar {
+        position: fixed;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        padding: 12px 16px;
+        background: rgba(3, 8, 14, 0.92);
+        border-top: 1px solid rgba(74, 100, 124, 0.45);
+        color: #8ef7cb;
+        font-size: 14px;
+        letter-spacing: 0.2px;
+        z-index: 10;
+        backdrop-filter: blur(10px);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="avatarSelector">
+      <button type="button" data-avatar="female" onclick="setAvatar('female')">Female</button>
+      <button type="button" data-avatar="male" onclick="setAvatar('male')">Male</button>
+      <button type="button" data-avatar="robo" onclick="setAvatar('robo')">Robo</button>
+    </div>
+
+    <div id="toolbar">
+      <button type="button" onclick="window.location.href='/'">Back To Chat</button>
+    </div>
+
+    <canvas id="avatarCanvas"></canvas>
+
+    <div id="cameraBox">
+      <video id="cameraFeed" autoplay playsinline muted></video>
+    </div>
+
+    <div id="statusBar">Listening...</div>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.165.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.165.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="{{ url_for('static', filename='avatar/avatar.js') }}"></script>
+  </body>
+</html>

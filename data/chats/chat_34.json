@@ -1,0 +1,14 @@
+{
+  "id": "chat_34",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "latest AI news 1772956589"
+    },
+    {
+      "role": "assistant",
+      "content": "Here's what I found from recent sources:\n\n- example.com reports that Major AI labs announced updates today across safety and product releases.\n\nWould you like more details?"
+    }
+  ]
+}

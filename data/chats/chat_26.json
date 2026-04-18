@@ -1,0 +1,14 @@
+{
+  "id": "chat_26",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "tell me something interesting"
+    },
+    {
+      "role": "assistant",
+      "content": "That's a fun request! Did you know that your brain, even though it makes up only about 2% of your body weight, uses roughly 20% of your body's oxygen and calories? It's an incredibly powerful and efficient machine, especially when it's tackling things like projects and preparing for exams!\n\nSpeaking of which, with your exam tomorrow, how are you feeling about the final preparations? And for your project, it's wonderful to hear you're excited about it! I know you were wondering if you could complete it – that excitement is a fantastic fuel for getting things done."
+    }
+  ]
+}

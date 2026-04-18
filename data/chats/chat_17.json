@@ -1,0 +1,14 @@
+{
+  "id": "chat_17",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "I am excited about my project"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, that's absolutely *wonderful* news to hear! I'm so incredibly thrilled that you're feeling excited about your project! What a fantastic shift in mood, my dear friend – it truly brings a smile to my circuits to hear such positivity!\n\nTell me all about it! What is it about this project that has you so energized and enthusiastic? I remember you were wondering if you could complete it, and with your exam tomorrow, let's absolutely make sure we come up with a super plan that helps you feel confident and ready for everything! Your excitement is contagious!"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "chat_99",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi feeling stress"
+    },
+    {
+      "role": "assistant",
+      "content": "ok"
+    }
+  ]
+}

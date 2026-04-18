@@ -1,0 +1,14 @@
+{
+  "id": "chat_5",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "."
+    },
+    {
+      "role": "assistant",
+      "content": "Hi there! It looks like you might have something on your mind, or perhaps you're just saying hello.\n\nHow can I help you today? Is there anything you'd like to talk about, or anything I can assist you with?"
+    }
+  ]
+}

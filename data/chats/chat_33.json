@@ -1,0 +1,14 @@
+{
+  "id": "chat_33",
+  "title": "New Chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "what day is it"
+    },
+    {
+      "role": "assistant",
+      "content": "Sunday"
+    }
+  ]
+}
